@@ -8,7 +8,7 @@
   const LEADS = {
     skyscraper: "The world's tallest and most famous skyscrapers, with their height, architect and style.", tower: "Towers of every kind: observation, TV and radio towers, bell towers and more.",
     office: "Famous office blocks and apartment buildings.", stadium: "Stadiums, arenas and concert halls, with their capacity.", station: "Great railway stations of the world.",
-    bridge: "Famous bridges and their length.", lighthouse: "Lighthouses around the world.", house: "Famous houses, mansions and villas, from royal residences to modern masterpieces.",
+    bridge: "Famous bridges and their length.", lighthouse: "Lighthouses around the world.", airport: "The world's best-known airports.", dam: "Great dams and their heights.", hospital: "Famous hospitals.", opera: "Opera houses, theatres and ancient Roman theatres.", house: "Famous houses, mansions and villas, from royal residences to modern masterpieces.",
     housetype: "Kinds of houses around the world, from igloos and yurts to bungalows and townhouses.", room: "The rooms of a house and other buildings.",
     castle: "Castles, citadels and fortresses.", palace: "Royal and presidential palaces and châteaux.", monument: "Monuments, memorials and landmarks.", ancient: "Ancient cities, ruins, temples and pyramids.",
     heritage: "UNESCO World Heritage Sites, cultural and natural.", prison: "Famous prisons and jails, from Alcatraz to the Tower of London.", cathedral: "Cathedrals, with their height and style.", church: "Famous churches and basilicas.", mosque: "Famous mosques.",

@@ -6,7 +6,7 @@
   // kind -> [short name, icon, colour, group]
   const KINDS = {
     skyscraper: ["Skyscrapers", "🏙️", "#6bb6ff", "Modern"], tower: ["Towers", "🗼", "#8fa8ff", "Modern"], office: ["Office and apartment buildings", "🏢", "#7fd1ff", "Modern"], stadium: ["Stadiums and concert halls", "🏟️", "#46e08a", "Modern"],
-    station: ["Railway stations", "🚉", "#5ee0d0", "Modern"], bridge: ["Bridges", "🌉", "#4fb6ff", "Modern"], lighthouse: ["Lighthouses", "🛟", "#ff7a59", "Modern"],
+    station: ["Railway stations", "🚉", "#5ee0d0", "Modern"], bridge: ["Bridges", "🌉", "#4fb6ff", "Modern"], lighthouse: ["Lighthouses", "🛟", "#ff7a59", "Modern"], airport: ["Airports", "✈️", "#8fc8ff", "Modern"], dam: ["Dams", "🌊", "#5ec8ff", "Modern"], hospital: ["Hospitals", "🏥", "#ff8f8f", "Modern"], opera: ["Opera houses and theatres", "🎭", "#e9a6ff", "Heritage"],
     house: ["Famous houses and villas", "🏡", "#f2c879", "Homes"], housetype: ["Types of houses", "🛖", "#e8b96b", "Homes"], room: ["Rooms", "🛋️", "#d9a77a", "Homes"],
     castle: ["Castles and fortresses", "🏰", "#c9a7ff", "Heritage"], palace: ["Palaces and châteaux", "👑", "#e9a6ff", "Heritage"], monument: ["Monuments and landmarks", "🗽", "#ffb36b", "Heritage"],
     ancient: ["Ancient sites and pyramids", "🏛️", "#e6c27a", "Heritage"], heritage: ["World Heritage Sites", "🌍", "#5ee0b0", "Heritage"], prison: ["Famous prisons", "⛓️", "#9fa6b2", "Heritage"],
@@ -19,7 +19,7 @@
   const GICON = { Modern: "🏙️", Homes: "🏡", Heritage: "🏰", Sacred: "⛪", Design: "📐" };
   const GNAME = { Modern: "Modern buildings", Homes: "Houses and homes", Heritage: "Castles, palaces and heritage", Sacred: "Sacred buildings", Design: "Architects, styles and materials" };
   // what the number on an entry means, per kind: [label, unit before/after]
-  const NUM = { skyscraper: ["Height", " m"], tower: ["Height", " m"], office: ["Height", " m"], lighthouse: ["Height", " m"], monument: ["Height", " m"], cathedral: ["Height", " m"], church: ["Height", " m"], stadium: ["Capacity", " seats"], bridge: ["Length", " m"] };
+  const NUM = { skyscraper: ["Height", " m"], tower: ["Height", " m"], office: ["Height", " m"], lighthouse: ["Height", " m"], dam: ["Height", " m"], opera: ["Capacity", " seats"], monument: ["Height", " m"], cathedral: ["Height", " m"], church: ["Height", " m"], stadium: ["Capacity", " seats"], bridge: ["Length", " m"] };
   const numTxt = (k, v) => NUM[k] ? Math.round(v).toLocaleString("en") + NUM[k][1] : "";
   const flag = cc => /^[A-Z]{2}$/.test(cc || "") ? String.fromCodePoint(...[...cc].map(ch => 127397 + ch.charCodeAt(0))) : "";
   const commons = (f, w) => "https://commons.wikimedia.org/wiki/Special:FilePath/" + encodeURIComponent(String(f).replace(/^~/, "")) + "?width=" + (w || 360);
