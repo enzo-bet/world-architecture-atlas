@@ -15,7 +15,8 @@
     temple: "Hindu, Buddhist and other temples.", synagogue: "Famous synagogues.", monastery: "Monasteries, abbeys and convents.", architect: "Architects through history, with their famous buildings.",
     style: "Architectural styles, from Classical and Gothic to Modernism and Brutalism.", buildingtype: "Kinds of buildings and what they are for.", element: "Parts of buildings: domes, arches, columns, roofs and more.",
     material: "What buildings are made of: stone, brick, concrete, steel, glass, wood and more."
-  };  document.body.dataset.page = kind;
+  };
+  document.body.dataset.page = kind;
   document.title = T.n + " · World Architecture Atlas";
   $("#bhero").style.setProperty("--c", K[2]);
   $("#bkick").textContent = K[1] + " " + K[3]; $("#btitle").textContent = T.n; $("#blead").textContent = LEADS[kind] || "";
