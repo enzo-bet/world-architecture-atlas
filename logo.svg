@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2c879"/><stop offset=".55" stop-color="#d98c5f"/><stop offset="1" stop-color="#a8553a"/></linearGradient></defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#g)"/>
+  <!-- skyline: classical temple, skyscraper, house -->
+  <path d="M9 50h46v4H9z" fill="#100d0b"/>
+  <path d="M11 30l9-6 9 6z" fill="#100d0b"/><path d="M12 31h16v2H12zM13 34h2v15h-2zM18 34h2v15h-2zM23 34h2v15h-2zM12 48h16v2H12z" fill="#100d0b"/>
+  <path d="M33 14h9v36h-9z" fill="#100d0b"/><path d="M37 8h1v6h-1z" fill="#100d0b"/>
+  <path d="M35 18h2v2h-2zM39 18h2v2h-2zM35 23h2v2h-2zM39 23h2v2h-2zM35 28h2v2h-2zM39 28h2v2h-2zM35 33h2v2h-2zM39 33h2v2h-2zM35 38h2v2h-2zM39 38h2v2h-2z" fill="#f2c879"/>
+  <path d="M44 38l6-6 6 6v12H44z" fill="#100d0b"/><path d="M48.5 43h3v7h-3z" fill="#f2c879"/>
+</svg>
