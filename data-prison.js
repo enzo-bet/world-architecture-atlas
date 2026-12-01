@@ -4,7 +4,7 @@
 ["Bastille",1865480,1370,"Bastille Exterior 1790 or 1791.jpg","Bastille",86,"Point(2.369167 48.853333)",0,"France","castle|prison|destroyed building or structure","" ,"4th arrondissement of Paris"],
 ["Devil's Island",220385,1852,"Îles du Salut.png","Devil's Island",44,"Point(-52.5833 5.29389)",0,"France","island|prison|penal colony","" ,"Cayenne|Kourou"],
 ["conciergerie de Paris",138101,0,"Paris Conciergerie 265.jpg","Conciergerie",44,"Point(2.345555555 48.856388888)",0,"France","prison|court","" ,"1st arrondissement of Paris"],
-["Baghdad Central Prison",334740,1955,"","Abu Ghraib prison",44,"Point(44.065 33.2925)",0,"Iraq","prison|military prison|defunct prison","" ,"Baghdad Governorate"],
+["Baghdad Central Prison",334740,1955,"Abu Ghraib cell block.jpg","Abu Ghraib prison",44,"Point(44.065 33.2925)",0,"Iraq","prison|military prison|defunct prison","" ,"Baghdad Governorate"],
 ["Tuol Sleng torture center",850268,1980,"TuolSlang1.jpg","Tuol Sleng Genocide Museum",43,"Point(104.917777777 11.549444444)",0,"Cambodia","museum|prison","" ,"Phnom Penh"],
 ["Lubyanka Building",646334,0,"Lubyanka CDM view from Panoramic view point 05-2015 img03.jpg","Lubyanka Building",40,"Point(37.62859469 55.7602157)",0,"Russia","prison|archive building|architectural landmark","Alexander Ivanov|Alexey Shchusev" ,"Krasnoselsky District"],
 ["Landsberg Prison",677676,1910,"Aerial image of the prison in Landsberg am Lech (view from the southeast).jpg","Landsberg Prison",32,"Point(10.866666666 48.054166666)",0,"West Germany|Germany","prison","" ,"Landsberg am Lech"],

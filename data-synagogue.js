@@ -122,7 +122,7 @@
 ["Synagogue of Turin",3508094,1884,"Synagogue de Turin (Torino).JPG","Synagogue of Turin",11,"Point(7.6821416 45.060267)",0,"Italy","","Enrico Petiti" ,"Moorish Revival architecture" ,"Turin|Torino"],
 ["Hobart Synagogue",5874758,0,"Hobart Synagogue.jpg","Hobart Synagogue",11,"Point(147.328 -42.8799)",0,"Australia","","" ,"Egyptian Revival architecture" ,"Tasmania|City of Hobart"],
 ["Italian Synagogue",2574448,0,"Italian Synagogue (Istanbul).jpg","Italian Synagogue (Istanbul)",11,"Point(28.9725 41.02555556)",0,"Turkey","","" ,"" ,"İstanbul|Istanbul"],
-["Little Western Wall",1333489,0,"","Little Western Wall",11,"Point(35.23409722 31.77850833)",0,"Israel","","" ,"" ,"Jerusalem"],
+["Little Western Wall",1333489,0,"The Little Western Wall P6070072.JPG","Little Western Wall",11,"Point(35.23409722 31.77850833)",0,"Israel","","" ,"" ,"Jerusalem"],
 ["Ari Synagogue",2386446,0,"Hhh22.jpg","Old Yishuv Court Museum",11,"Point(35.23019167 31.77516111)",0,"Israel","Judaism","" ,"" ,"Jerusalem"],
 ["Synagogue in Trnava",3845221,1891,"Synagogue Status Quo Ante in Trnava.jpg","Status Quo Ante Synagogue (Trnava)",11,"Point(17.59018 48.37807)",0,"Slovakia","","" ,"historicist architecture" ,"Trnava"],
 ["Dushanbe Synagogue",3321294,1900,"Synagogue of Dushanbe2.jpg","Dushanbe Synagogue",11,"Point(68.7273 38.513385)",0,"Tajikistan","Judaism","" ,"" ,"Dushanbe"],

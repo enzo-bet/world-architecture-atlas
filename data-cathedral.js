@@ -505,5 +505,5 @@
 ["Lodève Cathedral",1780440,0,"Lodeva catedral 1.jpg","Lodève Cathedral",10,"Point(3.317222222 43.731944444)",0,"France","Catholicism","" ,"Meridional Gothic" ,"Lodève"],
 ["Cathedral of the Holy Name",855497,1902,"Cathedral of the Holy Name - 1.jpg","Cathedral of the Holy Name, Mumbai",10,"Point(72.8306699 18.9233592)",0,"India","Catholicism","" ,"Gothic Revival" ,"Mumbai"],
 ["Sé Velha de Bragança",16538459,0,"Bragança Old Cathedral.jpg","Old Cathedral of the Holy Name of Jesus, Bragança",10,"Point(-6.756694 41.805675)",0,"Portugal","Catholicism","" ,"Manueline" ,"Sé, Santa Maria e Meixedo"],
-["Cathedral of the Merciful Jesus, Vitebsk",16538423,2004,"","Cathedral of the Merciful Jesus, Vitebsk",10,"Point(30.21547 55.16333)",32,"Belarus","Catholicism","" ,"" ,"Vitebsk|Viciebsk"]
+["Cathedral of the Merciful Jesus, Vitebsk",16538423,2004,"Church of the Merciful Jesus in Viciebsk - panoramio.jpg","Cathedral of the Merciful Jesus, Vitebsk",10,"Point(30.21547 55.16333)",32,"Belarus","Catholicism","" ,"" ,"Vitebsk|Viciebsk"]
 ];

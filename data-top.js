@@ -82,7 +82,7 @@ window.EDU_TOP = {
 ["Paris-Austerlitz",734017,1840,"Gare d'Austerlitz Façade Seine.jpg","Gare d'Austerlitz",34,"Point(2.365833333 48.842222222)",0,"France","station located on surface|underground railway station|railway station|dead-end railway station","Pierre-Louis Renaud" ,"" ,"13th arrondissement of Paris"]
   ],
   "bridge": [
-["Golden Gate Bridge",44440,1937,"","Golden Gate Bridge",111,"Point(-122.478611111 37.819722222)",8981,"United States","toll bridge|steel bridge|road bridge|suspension bridge","Joseph Strauss" ,"Golden Gate" ,"Marin County|San Francisco"],
+["Golden Gate Bridge",44440,1937,"GoldenGateBridge-001.jpg","Golden Gate Bridge",111,"Point(-122.478611111 37.819722222)",8981,"United States","toll bridge|steel bridge|road bridge|suspension bridge","Joseph Strauss" ,"Golden Gate" ,"Marin County|San Francisco"],
 ["Tower Bridge",83125,1886,"London - London Tower Bridge - 140806 171049.jpg","Tower Bridge",86,"Point(-0.075277777 51.505555555)",244,"United Kingdom","road bridge|bascule bridge|steel bridge|gothic revival bridge|suspension bridge","Horace Jones" ,"River Thames" ,"London Borough of Tower Hamlets|London Borough of Southwark"],
 ["Brooklyn Bridge",125006,1883,"Brooklyn Bridge and the Lower Manhattan skyline from Pebble Beach, New York.jpg","Brooklyn Bridge",84,"Point(-73.996333333 40.705666666)",5989,"United States","steel bridge|multi-level bridge|railway bridge|road bridge|cable-stayed bridge|suspension bridge","John Augustus Roebling" ,"East River" ,"Manhattan|Brooklyn"],
 ["London Bridge",130206,1973,"London Bridge Illuminated.jpg","London Bridge",78,"Point(-0.087777777 51.508055555)",283,"United Kingdom","prestressed concrete bridge|box girder bridge|arch bridge|road bridge","" ,"River Thames" ,"London|City of London|London Borough of Southwark"],
@@ -184,7 +184,7 @@ window.EDU_TOP = {
 ["Villa d'Este",746063,0,"Villa d'Este 01.jpg","Villa d'Este",47,"Point(12.796111111 41.9625)",0,"Italy","villa|Giardino all'italiana|fountain|Italian national museum|historical park museum|palazzo museum","Pirro Ligorio" ,"Renaissance architecture" ,"Tivoli" ,""],
 ["House with Chimaeras",1440653,1902,"House with Chimaeras-2020.jpg","House with Chimaeras",45,"Point(30.528611111 50.445)",0,"Ukraine","house|architectural heritage monument","Władysław Horodecki" ,"Art Nouveau architecture" ,"Kyiv" ,""],
 ["Stoclet Palace",239028,1905,"Palais Stoclet, vue ensemble.JPG","Stoclet Palace",45,"Point(4.41625 50.83514)",0,"Belgium","mansion","Josef Hoffmann" ,"Vienna Secession" ,"Woluwe-Saint-Pierre" ,"Stoclet family"],
-["Mount Vernon",731635,1754,"","Mount Vernon",41,"Point(-77.086111111 38.707777777)",0,"United States","house|plantation|estate","George Washington" ,"Palladian architecture|Georgian architecture" ,"Fairfax County" ,"George Washington|Bushrod Washington|Mount Vernon Ladies' Association of the Union"],
+["Mount Vernon",731635,1754,"West Face of Mansion, Mount Vernon, Near Alexandria, Virginia (2731038734).jpg","Mount Vernon",41,"Point(-77.086111111 38.707777777)",0,"United States","house|plantation|estate","George Washington" ,"Palladian architecture|Georgian architecture" ,"Fairfax County" ,"George Washington|Bushrod Washington|Mount Vernon Ladies' Association of the Union"],
 ["Mar-a-Lago",1262898,1927,"Mar-a-Lago, Palm Beach. FL, US.jpg","Mar-a-Lago",36,"Point(-80.03893 26.67701)",0,"United States","hotel|mansion|business|estate","Marion Sims Wyeth|Joseph Urban" ,"" ,"Palm Beach" ,"Donald Trump"],
 ["Rietveld Schröder House",914231,1923,"Rietveld Schröderhuis HayKranen-20.JPG","Rietveld Schröder House",36,"Point(5.147597 52.085333)",0,"Netherlands","single-family detached home|historic house museum","Truus Schröder-Schräder|Gerrit Rietveld" ,"De Stijl" ,"Utrecht" ,""],
 ["Villa Farnesina",1126723,1506,"Βίλα Φαρνεζίνα 2025-10-12 6129.jpg","Villa Farnesina",35,"Point(12.4675 41.893611111)",0,"Italy","villa|palazzo museum|museum of a public entity|religious museum","Baldassare Peruzzi" ,"Renaissance architecture" ,"Roma Capitale" ,"Italy"],
@@ -219,7 +219,7 @@ window.EDU_TOP = {
 ["Hammam",28077,0,"Turkish hamam in acre.jpg","Hammam",55,"",0,"","bathhouse|steambath","" ,""],
 ["sacristy",468939,0,"Sakristei Dom Köln.jpg","Sacristy",53,"",0,"","room|changing room|church element|Christian religious building space","church building" ,""],
 ["studio",746628,0,"619 Western 06.jpg","Studio",53,"",0,"","building|room|workshop","" ,""],
-["thermae",6581615,0,"","Thermae",51,"",0,"Ancient Rome","bathhouse|ancient Roman structure|therma (thermal bath)","" ,"ancient Roman bathing"],
+["thermae",6581615,0,"Roman Baths in Bath Spa, England - July 2006.jpg","Thermae",51,"",0,"Ancient Rome","bathhouse|ancient Roman structure|therma (thermal bath)","" ,"ancient Roman bathing"],
 ["dining room",661199,0,"Rotes Haus Esszimmer.jpg","Dining room",50,"",0,"","room","residential building" ,"eating|meal"],
 ["living room",475018,0,"Sittingroom-edit1.jpg","Living room",49,"",0,"","room","residential building" ,""],
 ["recording studio",746369,0,"Shirt Party recording studio.jpg","Recording studio",48,"",0,"","media studio facility","" ,"music production|sound recording process"],
@@ -295,12 +295,12 @@ window.EDU_TOP = {
 ["Rabat",3551,1146,"Kasbah des Oudaias P1060356.JPG","Rabat",191,"Point(-6.841388888 34.021111111)",0,"Morocco","city|national capital|big city","Rabat Prefecture" ,""],
 ["Taj Mahal",9141,1631,"Taj Mahal, Agra, India edit3.jpg","Taj Mahal",186,"Point(78.041944444 27.175)",0,"India","mausoleum|tomb","Agra|Uttar Pradesh" ,"Islamic architecture|Mughal architecture|architecture of Iran"],
 ["Lake Baikal",5513,0,"Olkhon Island and Lake Baikal.jpg","Lake Baikal",185,"Point(108.00472222 53.30277778)",0,"Russia","freshwater lake|Süßwassersee|World Heritage Site|lake|mountain lake","Buryatia|Irkutsk Oblast" ,""],
-["Valletta",23800,1566,"","Valletta",181,"Point(14.5125 35.897777777)",0,"Malta","city|local council of Malta","Port Region" ,""],
+["Valletta",23800,1566,"Malta, 2010 - panoramio - Bengt Nyman (23).jpg","Valletta",181,"Point(14.5125 35.897777777)",0,"Malta","city|local council of Malta","Port Region" ,""],
 ["Quito",2900,1534,"FACHADA ASAMBLEA NACIONAL. QUITO, 20 DE FEBRERO 2020. 01.jpg","Quito",181,"Point(-78.5125 -0.22)",0,"Ecuador","city","Quito Metro" ,""],
 ["Statue of Liberty",9202,1886,"Statue of Liberty and a sightseeing boat, Liberty Island, New York.jpg","Statue of Liberty",159,"Point(-74.044425277 40.689209166)",0,"United States","statue|observation tower|part of UNESCO World Heritage Site|colossal statue","New York City" ,"Neoclassical architecture"],
 ["Great Barrier Reef",7343,0,"GreatBarrierReef-EO.JPG","Great Barrier Reef",158,"Point(145.8 -16.4)",0,"Australia","coral reef","Queensland" ,""],
 ["Jaipur",66485,1727,"Jaipur Montage.png","Jaipur",146,"Point(75.82 26.915)",0,"India","urban area|big city|town in India|state capital","Jaipur district" ,""],
-["Verona",2028,-549,"","Verona",142,"Point(10.992777777 45.438611111)",0,"Italy","city|urban area|comune of Italy|big city|Italian city-state","Province of Verona" ,""],
+["Verona",2028,-549,"Aerial picture of Verona.jpg","Verona",142,"Point(10.992777777 45.438611111)",0,"Italy","city|urban area|comune of Italy|big city|Italian city-state","Province of Verona" ,""],
 ["Salvador",36947,1549,"SalvadorDaBahiaPalacioRioBranco.jpg","Salvador, Bahia",138,"Point(-38.492777777 -12.983055555)",0,"Brazil","municipality of Brazil|metropolitan region","Bahia" ,""],
 ["Stonehenge",39671,-3000,"Stonehenge Total.jpg","Stonehenge",136,"Point(-1.826111111 51.178888888)",0,"United Kingdom","henge|history museum|cromlech|archaeological site|monument","Amesbury" ,"prehistoric Britain"],
 ["Galapagos Islands",38095,1535,"Galápagos Islands ESA23188644.jpeg","Galápagos Islands",134,"Point(-90.55 -0.666666666)",0,"Ecuador","archipelago|WWF ecoregion","Galápagos Province" ,""]
@@ -309,7 +309,7 @@ window.EDU_TOP = {
 ["Bastille",1865480,1370,"Bastille Exterior 1790 or 1791.jpg","Bastille",86,"Point(2.369167 48.853333)",0,"France","castle|prison|destroyed building or structure","" ,"4th arrondissement of Paris"],
 ["Devil's Island",220385,1852,"Îles du Salut.png","Devil's Island",44,"Point(-52.5833 5.29389)",0,"France","island|prison|penal colony","" ,"Cayenne|Kourou"],
 ["conciergerie de Paris",138101,0,"Paris Conciergerie 265.jpg","Conciergerie",44,"Point(2.345555555 48.856388888)",0,"France","prison|court","" ,"1st arrondissement of Paris"],
-["Baghdad Central Prison",334740,1955,"","Abu Ghraib prison",44,"Point(44.065 33.2925)",0,"Iraq","prison|military prison|defunct prison","" ,"Baghdad Governorate"],
+["Baghdad Central Prison",334740,1955,"Abu Ghraib cell block.jpg","Abu Ghraib prison",44,"Point(44.065 33.2925)",0,"Iraq","prison|military prison|defunct prison","" ,"Baghdad Governorate"],
 ["Tuol Sleng torture center",850268,1980,"TuolSlang1.jpg","Tuol Sleng Genocide Museum",43,"Point(104.917777777 11.549444444)",0,"Cambodia","museum|prison","" ,"Phnom Penh"],
 ["Lubyanka Building",646334,0,"Lubyanka CDM view from Panoramic view point 05-2015 img03.jpg","Lubyanka Building",40,"Point(37.62859469 55.7602157)",0,"Russia","prison|archive building|architectural landmark","Alexander Ivanov|Alexey Shchusev" ,"Krasnoselsky District"],
 ["Landsberg Prison",677676,1910,"Aerial image of the prison in Landsberg am Lech (view from the southeast).jpg","Landsberg Prison",32,"Point(10.866666666 48.054166666)",0,"West Germany|Germany","prison","" ,"Landsberg am Lech"],
@@ -380,7 +380,7 @@ window.EDU_TOP = {
 ["Temple of Heaven",125445,0,"Temple of Heaven 20160323 01.jpg","Temple of Heaven",71,"Point(116.4066 39.8822)",0,"People's Republic of China","","" ,"Chinese architecture" ,"Tiantan Subdistrict"],
 ["Mahabodhi Temple",4513,0,"Mahabodhitemple.jpg","Mahabodhi Temple",70,"Point(84.991358 24.696004)",0,"India","Buddhism","" ,"" ,"Bodh Gaya"],
 ["Karnak Temple Complex",522862,-1899,"Luxor, Egypt, Karnak.jpg","Karnak",66,"Point(32.658333333 25.718333333)",0,"Egypt","","" ,"ancient Egyptian architecture" ,"Luxor Governorate|Karnak"],
-["Heliopolis",191687,0,"","Heliopolis (ancient Egypt)",63,"Point(31.288888888 30.129527777)",0,"Egypt","","" ,"" ,"Cairo Governorate"],
+["Heliopolis",191687,0,"Obelisk-SesostrisI-Heliopolis.JPG","Heliopolis (ancient Egypt)",63,"Point(31.288888888 30.129527777)",0,"Egypt","","" ,"" ,"Cairo Governorate"],
 ["Kinkaku-ji Temple",270983,1397,"Water reflection of Kinkaku-ji Temple a sunny day, Kyoto, Japan.jpg","Kinkaku-ji",60,"Point(135.7285 35.0395)",0,"Japan","Shōkoku-ji school","" ,"" ,"Kita-ku"],
 ["Luxor Temple",319841,-1399,"Pylons and obelisk Luxor temple.JPG","Luxor Temple",59,"Point(32.639166666 25.7)",0,"Egypt","","" ,"" ,"Luxor"],
 ["Konark Sun Temple",752091,1201,"Konark Sun Temple Architecture9.jpg","Konark Sun Temple",57,"Point(86.094596 19.887444)",0,"India","","" ,"Kalinga architecture" ,"Puri district"]
@@ -443,11 +443,11 @@ window.EDU_TOP = {
 ["Gothic architecture",176483,0,"Winchester cathedral flags.jpg","Gothic architecture",87,"",0,"","architecture|Gothic art","" ,"Brockhaus and Efron Encyclopedic Dictionary|Encyclopædia Britannica 11th edition|Small Brockhaus and Efron Encyclopedic Dictionary|Encyclopedia of the Middle Ages|The Oxford Dictionary of the Middle Ages|The Nuttall Encyclopædia"],
 ["Rococo",122960,1730,"JAMeissonnierTable.jpg","Rococo",85,"",0,"","Baroque art","Classicism" ,"Brockhaus and Efron Encyclopedic Dictionary|The Nuttall Encyclopædia|Small Brockhaus and Efron Encyclopedic Dictionary|Encyclopædia Britannica 11th edition"],
 ["pop art",134147,1950,"GILL, James, 519 Pink Marilyn (2008).jpg","Pop art",80,"",0,"","","abstract expressionism|popular culture|advertising|Dada|comic" ,"Armenian Soviet Encyclopedia, vol. 9"],
-["realism",10857409,0,"","Realism (arts)",78,"",0,"","","" ,"Small Brockhaus and Efron Encyclopedic Dictionary"],
+["realism",10857409,0,"Eilif Peterssen - Summer Night - Google Art Project.jpg","Realism (arts)",78,"",0,"","","" ,"Small Brockhaus and Efron Encyclopedic Dictionary"],
 ["Minimalism",173436,0,"Kazimir Malevich, 1915, Black Suprematic Square, oil on linen canvas, 79.5 x 79.5 cm, Tretyakov Gallery, Moscow.jpg","Minimalism",74,"",0,"","","modernism" ,""],
 ["Mannerism",131808,1520,"Parmigianino - Madonna and Child with Angels, known as the Madonna with the Long Neck.jpg","Mannerism",73,"",0,"","Renaissance","" ,"National Encyclopedia of Uzbekistan|Great Soviet Encyclopedia (1926–1947)|Armenian Soviet Encyclopedia, vol. 7"],
 ["Romanesque architecture",46261,0,"Speyer---Cathedral---South-View---(Gentry).jpg","Romanesque architecture",69,"",0,"","Romanesque art","" ,""],
-["Islamic architecture",212940,0,"","Islamic architecture",66,"",0,"","architecture|Islamic art","" ,"Brockhaus and Efron Encyclopedic Dictionary|The New Student's Reference Work|Small Brockhaus and Efron Encyclopedic Dictionary"]
+["Islamic architecture",212940,0,"Jerusalem DomeoftheRock J65.JPG","Islamic architecture",66,"",0,"","architecture|Islamic art","" ,"Brockhaus and Efron Encyclopedic Dictionary|The New Student's Reference Work|Small Brockhaus and Efron Encyclopedic Dictionary"]
   ],
   "buildingtype": [
 ["house",3947,0,"Ranch style home in Salinas, California.JPG","House",237,"",0,"","built structure|residential building|shelter|building","home|dwelling|shelter|housing"],

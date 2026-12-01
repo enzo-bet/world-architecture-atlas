@@ -16,7 +16,7 @@
 ["Bratsk Hydroelectric Power Station",1965517,1954,"Bratsk HPP 02.jpg","Bratsk Hydroelectric Power Station",21,"Point(101.786111 56.286111)",0,"Russia","dam|hydroelectric power station","Angara" ,"Bratsk"],
 ["Capanda Dam",2885177,1989,"Capanda 01.jpg","Capanda Dam",21,"Point(15.466888888 -9.79475)",110,"Angola","dam|hydroelectric power station","Cuanza River" ,"Malanje Province"],
 ["Krasnoyarsk Dam",1120899,1956,"Krasnoyarsk Dam (Divnogorsk, Krasnoyarsk Krai) 4Y1A8681 (28329488116).jpg","Krasnoyarsk Dam",21,"Point(92.294444 55.934722)",0,"Russia","dam|hydroelectric power station|public company","Yenisei" ,"Krasnoyarsk Krai"],
-["Tishrin Dam",594024,1991,"","Tishrin Dam",20,"Point(38.183305555 36.381388888)",0,"Syria","dam|hydroelectric power station","Euphrates" ,"Aleppo"],
+["Tishrin Dam",594024,1991,"سد تشرين.jpg","Tishrin Dam",20,"Point(38.183305555 36.381388888)",0,"Syria","dam|hydroelectric power station","Euphrates" ,"Aleppo"],
 ["Iron Gate I Hydroelectric Power Station",1289417,1964,"Eisernes Tor Staudamm.JPG","Iron Gate I Hydroelectric Power Station",20,"Point(22.52916667 44.67083333)",0,"Serbia|Romania","dam|road bridge|hydroelectric power station","Danube" ,"Drobeta-Turnu Severin|Kladovo Municipality"],
 ["Roseires Dam",1265064,1966,"Roseires Dam.jpg","Roseires Dam",20,"Point(34.38861111 11.79972222)",0,"Sudan","dam|hydroelectric power station","" ,"Blue Nile State"],
 ["Sup'ung Dam",708579,1943,"SupongDamOct2010-2.jpg","Sup'ung Dam",19,"Point(124.96194444 40.46111111)",0,"People's Republic of China","dam|hydroelectric power station","" ,"Kuandian Manchu Autonomous County"],

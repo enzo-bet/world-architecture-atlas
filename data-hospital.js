@@ -21,7 +21,7 @@
 ["hôpital Ambroise-Paré",3145128,1923,"Boulogne hopital ambroise-pare.jpg","Ambroise Paré Hospital (Boulogne-Billancourt)",18,"Point(2.23556 48.8492)",0,"France","hospital|facility","" ,"Boulogne-Billancourt"],
 ["Leishenshan Hospital",83766264,2020,"Gate of Wuhan Leishenshan Hospital (3).jpg","Leishenshan Hospital",18,"Point(114.288276 30.432048)",0,"People's Republic of China","hospital","" ,"Jiangxia District"],
 ["Vienna General Hospital",180080,1686,"Alsergrund (Wien) - AKH, Haupteingang.JPG","Vienna General Hospital",17,"Point(16.3475 48.22)",0,"Austria","hospital|building complex|university hospital","" ,"Vienna|Alsergrund"],
-["Nasser Medical Complex",123265885,1960,"","Nasser Hospital",17,"Point(34.293258571 31.347828757)",0,"Palestine","hospital","" ,"Khan Yunis"],
+["Nasser Medical Complex",123265885,1960,"Palestine Red Crescent Society's ambulance after being targeted by Israeli missile in Khan Yunis.png","Nasser Hospital",17,"Point(34.293258571 31.347828757)",0,"Palestine","hospital","" ,"Khan Yunis"],
 ["Hadassah Medical Center",2331605,1930,"Hadassah Medical Center by David Shankbone.jpg","Hadassah Medical Center",17,"Point(35.149166666 31.764722222)",0,"Israel|Mandatory Palestine","hospital","" ,"Jerusalem"],
 ["Boston Children's Hospital",1000479,1869,"Tch-boston.jpg","Boston Children's Hospital",17,"Point(-71.106388888 42.337222222)",0,"United States","hospital|nonprofit organization","" ,"Massachusetts"],
 ["The University of Texas MD Anderson Cancer Center",1525831,1941,"M. D. Anderson Cancer Center Main Building.jpg","MD Anderson Cancer Center",16,"Point(-95.3975 29.7078)",0,"United States","hospital|university|public educational institution of the United States","" ,"Texas|Houston|Harris County"],
