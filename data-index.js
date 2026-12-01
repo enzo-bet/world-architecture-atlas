@@ -5,15 +5,17 @@ const EDU_TYPES = {
   office: { n: "Office and apartment buildings", count: 97, min: 15, person: 0, f: ["Architect", "Style", "City"] },
   stadium: { n: "Stadiums and concert halls", count: 262, min: 25, person: 0, f: ["Architect", "City", "Home team"] },
   station: { n: "Railway stations", count: 62, min: 25, person: 0, f: ["Architect", "Style", "City"] },
-  bridge: { n: "Bridges", count: 53, min: 30, person: 0, f: ["Designer", "Crosses", "City"] },
+  bridge: { n: "Bridges", count: 333, min: 15, person: 0, f: ["Designer", "Crosses", "City"] },
   lighthouse: { n: "Lighthouses", count: 42, min: 12, person: 0, f: ["Architect", "City"] },
   house: { n: "Famous houses, mansions and villas", count: 135, min: 12, person: 0, f: ["Architect", "Style", "City", "Owner"] },
   housetype: { n: "Types of houses", count: 113, min: 10, person: 0, f: ["Made of", "Part of"] },
+  room: { n: "Rooms", count: 102, min: 15, person: 0, f: ["Part of", "Used for"] },
   castle: { n: "Castles and fortresses", count: 233, min: 20, person: 0, f: ["Style", "City", "Built by"] },
   palace: { n: "Palaces and châteaux", count: 259, min: 20, person: 0, f: ["Architect", "Style", "City"] },
   monument: { n: "Monuments and landmarks", count: 228, min: 25, person: 0, f: ["Architect", "Style", "City"] },
   ancient: { n: "Ancient sites and pyramids", count: 458, min: 30, person: 0, f: ["Culture", "Period", "City"] },
   heritage: { n: "World Heritage Sites", count: 709, min: 30, person: 0, f: ["Region", "Style"] },
+  prison: { n: "Famous prisons", count: 34, min: 15, person: 0, f: ["Architect", "City"] },
   cathedral: { n: "Cathedrals", count: 219, min: 15, person: 0, f: ["Architect", "Style", "City"] },
   church: { n: "Churches and basilicas", count: 105, min: 30, person: 0, f: ["Architect", "Style", "City"] },
   mosque: { n: "Mosques", count: 425, min: 15, person: 0, f: ["Architect", "Style", "City"] },
@@ -22,5 +24,7 @@ const EDU_TYPES = {
   monastery: { n: "Monasteries and abbeys", count: 120, min: 20, person: 0, f: ["Style", "City", "Order"] },
   architect: { n: "Architects", count: 466, min: 25, person: 1, f: ["Notable work", "Movement", "Awards"] },
   style: { n: "Architectural styles", count: 242, min: 10, person: 0, f: ["Influenced by", "Famous buildings"] },
-  buildingtype: { n: "Types of buildings", count: 244, min: 30, person: 0, f: ["Used for"] }
+  buildingtype: { n: "Types of buildings", count: 244, min: 30, person: 0, f: ["Used for"] },
+  element: { n: "Parts of buildings", count: 601, min: 15, person: 0, f: ["Part of", "Made of"] },
+  material: { n: "Building materials", count: 184, min: 15, person: 0, f: ["Made from", "Used for"] }
 };

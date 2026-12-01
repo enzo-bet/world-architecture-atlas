@@ -82,20 +82,20 @@ window.EDU_TOP = {
 ["Paris-Austerlitz",734017,1840,"Gare d'Austerlitz Façade Seine.jpg","Gare d'Austerlitz",34,"Point(2.365833333 48.842222222)",0,"France","station located on surface|underground railway station|railway station|dead-end railway station","Pierre-Louis Renaud" ,"" ,"13th arrondissement of Paris"]
   ],
   "bridge": [
-["Golden Gate Bridge",44440,1937,"GoldenGateBridge-001.jpg","Golden Gate Bridge",111,"Point(-122.478611111 37.819722222)",8981,"United States","steel bridge|toll bridge|road bridge|suspension bridge","Joseph Strauss" ,"Golden Gate" ,"San Francisco|Marin County"],
-["Tower Bridge",83125,1886,"London - London Tower Bridge - 140806 171049.jpg","Tower Bridge",86,"Point(-0.075277777 51.505555555)",244,"United Kingdom","gothic revival bridge|bascule bridge|steel bridge|road bridge|suspension bridge","Horace Jones" ,"River Thames" ,"London Borough of Tower Hamlets|London Borough of Southwark"],
+["Golden Gate Bridge",44440,1937,"","Golden Gate Bridge",111,"Point(-122.478611111 37.819722222)",8981,"United States","toll bridge|steel bridge|road bridge|suspension bridge","Joseph Strauss" ,"Golden Gate" ,"Marin County|San Francisco"],
+["Tower Bridge",83125,1886,"London - London Tower Bridge - 140806 171049.jpg","Tower Bridge",86,"Point(-0.075277777 51.505555555)",244,"United Kingdom","road bridge|bascule bridge|steel bridge|gothic revival bridge|suspension bridge","Horace Jones" ,"River Thames" ,"London Borough of Tower Hamlets|London Borough of Southwark"],
 ["Brooklyn Bridge",125006,1883,"Brooklyn Bridge and the Lower Manhattan skyline from Pebble Beach, New York.jpg","Brooklyn Bridge",84,"Point(-73.996333333 40.705666666)",5989,"United States","steel bridge|multi-level bridge|railway bridge|road bridge|cable-stayed bridge|suspension bridge","John Augustus Roebling" ,"East River" ,"Manhattan|Brooklyn"],
-["London Bridge",130206,1973,"London Bridge Illuminated.jpg","London Bridge",78,"Point(-0.087777777 51.508055555)",283,"United Kingdom","box girder bridge|prestressed concrete bridge|road bridge|arch bridge","" ,"River Thames" ,"London|City of London|London Borough of Southwark"],
-["Millau Viaduct",99236,2001,"Creissels et Viaduct de Millau.jpg","Millau Viaduct",74,"Point(3.0225 44.080277777)",2460,"France","steel bridge|road bridge|cable-stayed bridge","Norman Foster|Foster and Partners" ,"railroad line from Béziers to Neussargues|Tarn" ,"Creissels|Millau"],
+["London Bridge",130206,1973,"London Bridge Illuminated.jpg","London Bridge",78,"Point(-0.087777777 51.508055555)",283,"United Kingdom","prestressed concrete bridge|box girder bridge|arch bridge|road bridge","" ,"River Thames" ,"London|City of London|London Borough of Southwark"],
+["Millau Viaduct",99236,2001,"Creissels et Viaduct de Millau.jpg","Millau Viaduct",74,"Point(3.0225 44.080277777)",2460,"France","steel bridge|road bridge|cable-stayed bridge","Norman Foster|Foster and Partners" ,"railroad line from Béziers to Neussargues|Tarn" ,"Millau|Creissels"],
 ["Akashi Kaikyō Bridge",184213,1996,"Akashi Bridge.JPG","Akashi Kaikyo Bridge",71,"Point(135.020277777 34.616388888)",3911,"Japan","steel bridge|road bridge|suspension bridge","Satoshi Kashima" ,"Akashi Strait" ,"Awaji|Tarumi-ku"],
-["Crimean Bridge",2652980,2015,"Крымский мост 13 сентября 2019 года (1).jpg","Crimean Bridge",69,"Point(36.5061 45.3086)",19000,"Ukraine|Russia","cross-sea bridge|truss arch bridge|railway bridge|road bridge","" ,"Strait of Kerch" ,"Russia|Ukraine|Kerch|Temryuksky District"],
-["Stari Most",188528,1566,"Old Bridge in Mostar during sunset.jpg","Stari Most",61,"Point(17.815027777 43.337277777)",29,"Bosnia and Herzegovina","ottoman bridge|heritage designation|deck arch bridge|stone bridge|bridge","" ,"Neretva" ,"Herzegovina-Neretva Canton|Mostar|City of Mostar"],
-["Bosphorus Bridge",4484,1973,"Bosphore - Pont du Bosphore.jpg","Bosphorus Bridge",58,"Point(29.034027777 41.045555555)",1560,"Turkey","cross-sea bridge|steel bridge|toll bridge|road bridge|suspension bridge","Gilbert Roberts|William Brown" ,"Bosporus Strait" ,"Istanbul|İstanbul"],
+["Crimean Bridge",2652980,2015,"Крымский мост 13 сентября 2019 года (1).jpg","Crimean Bridge",69,"Point(36.5061 45.3086)",19000,"Russia|Ukraine","road bridge|cross-sea bridge|truss arch bridge|railway bridge","" ,"Strait of Kerch" ,"Russia|Ukraine|Kerch|Temryuksky District"],
+["Charles Bridge",204871,1357,"Prague 07-2016 View from Petrinska Tower img2.jpg","Charles Bridge",62,"Point(14.411944444 50.086388888)",516,"Czech Republic","stone bridge|footbridge|arch bridge|street","Peter Parler" ,"Vltava" ,"Prague 1|Old Town|Malá Strana"],
+["Stari Most",188528,1566,"Old Bridge in Mostar during sunset.jpg","Stari Most",61,"Point(17.815027777 43.337277777)",29,"Bosnia and Herzegovina","heritage designation|stone bridge|deck arch bridge|ottoman bridge|bridge","" ,"Neretva" ,"Mostar|Herzegovina-Neretva Canton|City of Mostar"],
+["Pont du Gard",189764,50,"Pont du Gard BLS.jpg","Pont du Gard",59,"Point(4.5355 43.9473)",900,"France","stone bridge|ancient Roman structure|Roman aqueduct|Roman bridge|arch bridge","" ,"Gardon" ,"Vers-Pont-du-Gard"],
+["Aqueduct of Segovia",244947,200,"Aqueduct of Segovia 08.jpg","Aqueduct of Segovia",58,"Point(-4.117805555 40.947888888)",17,"Spain","stone bridge|Roman aqueduct|arch bridge|architectural heritage monument","" ,"" ,"Segovia"],
+["Bosphorus Bridge",4484,1973,"Bosphore - Pont du Bosphore.jpg","Bosphorus Bridge",58,"Point(29.034027777 41.045555555)",1560,"Turkey","toll bridge|cross-sea bridge|steel bridge|road bridge|suspension bridge","William Brown|Gilbert Roberts" ,"Bosporus Strait" ,"Istanbul|İstanbul"],
 ["Forth Bridge",275,1890,"Forthrailbridgefromsouthqueensferry.jpg","Forth Bridge",55,"Point(-3.3876 55.9984)",2529,"United Kingdom","steel bridge|cantilever bridge|railway bridge|truss bridge","Benjamin Baker|Sir John Fowler, 1st Baronet" ,"Firth of Forth" ,"Fife|City of Edinburgh"],
-["Verrazzano-Narrows Bridge",125673,1964,"Verrazano Narrows Bridge aerial 2003.jpg","Verrazzano–Narrows Bridge",55,"Point(-74.045555555 40.606388888)",4176,"United States","double-decker bridge|toll bridge|road bridge|suspension bridge","" ,"The Narrows" ,"Brooklyn|Staten Island"],
-["Vasco da Gama Bridge",233737,1995,"Vasco da Gama Bridge 03.JPG","Vasco da Gama Bridge",52,"Point(-9.043305555 38.762194444)",12345,"Portugal","reinforced concrete bridge|viaduct|road bridge|cable-stayed bridge|cultural heritage","Michel Virlogeux|Armando Rito|Charles Lavigne" ,"North railway line|Tagus" ,"Alcochete|Samouco|Parque das Nações|Sacavém e Prior Velho"],
-["George Washington Bridge",125821,1931,"George Washington Bridge from Riverside Drive Eric Sorenson.jpg","George Washington Bridge",51,"Point(-73.9525 40.851666666)",1450,"United States","toll bridge|multi-level bridge|road bridge|suspension bridge","Cass Gilbert|Othmar Hermann Ammann" ,"Hudson River" ,"Manhattan|Fort Lee"],
-["Westminster Bridge",456960,1750,"Westminster, London (7660306446).jpg","Westminster Bridge",49,"Point(-0.121944444 51.500833333)",250,"United Kingdom","tram bridge|road bridge|arch bridge","Thomas Page" ,"River Thames" ,"London Borough of Lambeth|City of Westminster"]
+["Verrazzano-Narrows Bridge",125673,1964,"Verrazano Narrows Bridge aerial 2003.jpg","Verrazzano–Narrows Bridge",55,"Point(-74.045555555 40.606388888)",4176,"United States","road bridge|double-decker bridge|toll bridge|suspension bridge","" ,"The Narrows" ,"Brooklyn|Staten Island"]
   ],
   "lighthouse": [
 ["Lighthouse of Alexandria",43244,-278,"Antikes Alexandria Karte.JPG","Lighthouse of Alexandria",96,"Point(29.885 31.214167)",137,"Egypt","lighthouse|destroyed building or structure|Wonder of the Ancient World","Sostratus of Cnidus" ,"Alexandria"],
@@ -144,6 +144,22 @@ window.EDU_TOP = {
 ["longhouse",504106,0,"Borg Vestvågøy LC0165.jpg","Longhouse",38,"",0,"","house","" ,""],
 ["trullo",323069,0,"Alberobello BW 2016-10-16 13-44-51.jpg","Trullo",38,"",0,"","house|dry stone hut","" ,""],
 ["clergy house",607241,0,"2025 Plebania w Radochowie (1).jpg","Clergy house",37,"",0,"","house|building of public administration|residential building|religious building","" ,""]
+  ],
+  "room": [
+["kitchen",43164,0,"Kitchenwhitehouse.jpg","Kitchen",143,"",0,"","room","" ,"cooking|storage"],
+["bathroom",190771,0,"Restaurant bathroom with two-way mirror.jpg","Bathroom",88,"",0,"","room","" ,"hygiene|bathing"],
+["sauna",57036,0,"Sauna 2.jpg","Sauna",80,"",0,"Finland","building|bathroom|bathing facility","" ,"sauning"],
+["bedroom",193837,0,"Berlin Villa Borsig Tegel asv2019-08 img09.jpg","Bedroom",77,"",0,"","room|sleeping place","" ,"sexual intercourse|sleep"],
+["nightclub",622425,0,"San Francisco Club X big room 2023.jpg","Nightclub",62,"",0,"","dance hall|music venue|alcohol drinking establishment|performing arts building|dance venue","" ,""],
+["atrium",189265,0,"University Park MMB «25 Engineering and Science Learning Centre.jpg","Atrium (architecture)",59,"",0,"","room|courtyard|architectural element","domus|ancient Roman architecture" ,"common room"],
+["Hammam",28077,0,"Turkish hamam in acre.jpg","Hammam",55,"",0,"","bathhouse|steambath","" ,""],
+["sacristy",468939,0,"Sakristei Dom Köln.jpg","Sacristy",53,"",0,"","room|changing room|church element|Christian religious building space","church building" ,""],
+["studio",746628,0,"619 Western 06.jpg","Studio",53,"",0,"","building|room|workshop","" ,""],
+["thermae",6581615,0,"","Thermae",51,"",0,"Ancient Rome","bathhouse|ancient Roman structure|therma (thermal bath)","" ,"ancient Roman bathing"],
+["dining room",661199,0,"Rotes Haus Esszimmer.jpg","Dining room",50,"",0,"","room","residential building" ,"eating|meal"],
+["living room",475018,0,"Sittingroom-edit1.jpg","Living room",49,"",0,"","room","residential building" ,""],
+["recording studio",746369,0,"Shirt Party recording studio.jpg","Recording studio",48,"",0,"","media studio facility","" ,"music production|sound recording process"],
+["classroom",621114,0,"Andrew Classroom De La Salle University.jpeg","Classroom",46,"",0,"","room","school building" ,"study"]
   ],
   "castle": [
 ["Château de Montsoreau",1143049,990,"Chateau de Montsoreau Museum of contemporary art Loire Valley France.jpg","Château de Montsoreau",100,"Point(0.0622 47.2156)",0,"France","museum building|château|castle|palace","Renaissance architecture" ,"Montsoreau" ,"Jean II de Chambes"],
@@ -224,6 +240,22 @@ window.EDU_TOP = {
 ["Salvador",36947,1549,"SalvadorDaBahiaPalacioRioBranco.jpg","Salvador, Bahia",138,"Point(-38.492777777 -12.983055555)",0,"Brazil","municipality of Brazil|metropolitan region","Bahia" ,""],
 ["Stonehenge",39671,-3000,"Stonehenge Total.jpg","Stonehenge",136,"Point(-1.826111111 51.178888888)",0,"United Kingdom","henge|history museum|cromlech|archaeological site|monument","Amesbury" ,"prehistoric Britain"],
 ["Galapagos Islands",38095,1535,"Galápagos Islands ESA23188644.jpeg","Galápagos Islands",134,"Point(-90.55 -0.666666666)",0,"Ecuador","archipelago|WWF ecoregion","Galápagos Province" ,""]
+  ],
+  "prison": [
+["Bastille",1865480,1370,"Bastille Exterior 1790 or 1791.jpg","Bastille",86,"Point(2.369167 48.853333)",0,"France","castle|prison|destroyed building or structure","" ,"4th arrondissement of Paris"],
+["Devil's Island",220385,1852,"Îles du Salut.png","Devil's Island",44,"Point(-52.5833 5.29389)",0,"France","island|prison|penal colony","" ,"Cayenne|Kourou"],
+["conciergerie de Paris",138101,0,"Paris Conciergerie 265.jpg","Conciergerie",44,"Point(2.345555555 48.856388888)",0,"France","prison|court","" ,"1st arrondissement of Paris"],
+["Baghdad Central Prison",334740,1955,"","Abu Ghraib prison",44,"Point(44.065 33.2925)",0,"Iraq","prison|military prison|defunct prison","" ,"Baghdad Governorate"],
+["Tuol Sleng torture center",850268,1980,"TuolSlang1.jpg","Tuol Sleng Genocide Museum",43,"Point(104.917777777 11.549444444)",0,"Cambodia","museum|prison","" ,"Phnom Penh"],
+["Lubyanka Building",646334,0,"Lubyanka CDM view from Panoramic view point 05-2015 img03.jpg","Lubyanka Building",40,"Point(37.62859469 55.7602157)",0,"Russia","prison|archive building|architectural landmark","Alexander Ivanov|Alexey Shchusev" ,"Krasnoselsky District"],
+["Landsberg Prison",677676,1910,"Aerial image of the prison in Landsberg am Lech (view from the southeast).jpg","Landsberg Prison",32,"Point(10.866666666 48.054166666)",0,"West Germany|Germany","prison","" ,"Landsberg am Lech"],
+["Sednaya Prison",12215498,1987,"Sednaya prison after the Fall of Assad.png","Sednaya Prison",32,"Point(36.328611111 33.665)",0,"Syria","prison","" ,"Damascus|Saidnaya"],
+["Evin Prison",387503,1963,"EvinHouseofDetention.jpg","Evin Prison",30,"Point(51.384 35.796)",0,"Iran","prison|architectural ensemble","" ,"District 2"],
+["Umeå Old Prison",4491003,1861,"Umeå gamla fängelse huvudbyggnad framsidan.jpg","Umeå Old Prison",26,"Point(20.275388888 63.822333333)",0,"Sweden","prison|hotel|architectural ensemble","Theodor Anckarsvärd" ,"Umeå kommun|Umeå Municipality"],
+["Mamertine Prison",1035634,0,"San Giuseppe dei Falegnami (Roma) - Facciata (Mamertinum).jpg","Mamertine Prison",25,"Point(12.485367 41.892456)",0,"Italy","prison|archaeological site","" ,"Rome"],
+["Newgate Prison",1822183,1188,"Old Newgate.jpg","Newgate Prison",25,"Point(-0.101919444 51.515691666)",0,"United Kingdom","prison|destroyed building or structure","" ,"City of London"],
+["Terrorism Confinement Center",116608704,2022,"CECOT logo.svg","CECOT",22,"Point(-88.805 13.533611111)",0,"El Salvador","prison|supermax prison","" ,"Tecoluca"],
+["Pawiak",116366,1835,"Więzienie Pawiak w latach 20.jpg","Pawiak",21,"Point(20.990555555 52.246388888)",0,"Poland","prison","Enrico Marconi" ,"Warsaw"]
   ],
   "cathedral": [
 ["Church of the Holy Sepulchre",187702,335,"The Church of the Holy Sepulchre-Jerusalem.JPG","Church of the Holy Sepulchre",76,"Point(35.22975 31.778444444)",0,"Palestine|Israel","Eastern Orthodox Church|Armenian Apostolic Church|Christianity|Catholicism","" ,"Early Christian architecture|Gothic architecture|Romanesque architecture" ,"Old City of Jerusalem"],
@@ -368,5 +400,37 @@ window.EDU_TOP = {
 ["skyscraper",11303,0,"Taipei101.portrait.altonthompson.jpg","Skyscraper",114,"",0,"","tower block",""],
 ["nest",4785,0,"Hausrotschwanz Brutpflege 2006-05-24 211.jpg","Nest",112,"",0,"","animal shelter created by an animal","nesting"],
 ["cathedral",2977,0,"CathedraleNotre-DameDeParis.jpg","Cathedral",111,"",0,"","church building",""]
+  ],
+  "element": [
+["window",35473,0,"Malý Berlín 1084u.jpg","Window",158,"",0,"","building material|bay|separator|architectural element","façade|building|door|house" ,"glass"],
+["door",36794,0,"L-door.png","Door",149,"",0,"","architectural element|geographical feature|device|obstacle","wall|window|doorway|tram|vehicle|house" ,""],
+["kitchen",43164,0,"Kitchenwhitehouse.jpg","Kitchen",143,"",0,"","room","" ,""],
+["wall",42948,0,"2015 Zakład Karny w Kłodzku 02.JPG","Wall",135,"",0,"","separation barrier|enclosing structure|built structure|structural support","fortification|building|house" ,""],
+["arch",12277,0,"Arch (PSF).png","Arch",126,"",0,"","architectural element|built structure","" ,""],
+["roof",83180,0,"Am Markt, Pirna 120449116.jpg","Roof",120,"",0,"","fixed construction|architectural element|covering|shelter|enclosing structure","building envelope|house|building" ,"metal|bark|reinforced concrete|slate|roof tile"],
+["grave",173387,0,"Sandakan Sabah OldJapaneseCemetery-06.jpg","Grave",116,"",0,"","memorial|tomb space|funerary structure|cultural property","cemetery" ,""],
+["dome",12493,0,"Spb 06-2017 img07 Trinity Cathedral.jpg","Dome",112,"",0,"","vault","" ,""],
+["room",180516,0,"Japanese youth hostel room.jpg","Room",111,"",0,"","artificial physical structure|facility|interior space","artificial physical structure|building" ,""],
+["carpet",163446,0,"Black carpet.jpg","Carpet",105,"",0,"","rug|floor covering","" ,"synthetic fiber|wool"],
+["stairs",12511,0,"Muzeum Sztuki Nowoczesnej, wnętrza, hol ze schodami 017, KsP listopad 2024.jpg","Stairs",104,"",0,"","architectural element|structural support|footpath|horizontal structural element","stairwell|street|park|building" ,""],
+["coat of arms",14659,0,"Saint-Malo - armes de Bretagne.jpg","Coat of arms",104,"",0,"","symbol|flag or coat of arms|architectural element","achievement" ,""],
+["stadium",483110,0,"Camp nou before F.C. Barcelona - Real Madrid league match of 2012.JPG","Stadium",98,"",0,"","sports facility|sports building|sports venue","" ,""],
+["traffic light",8004,1868,"Feurouge.jpg","Traffic light",96,"",0,"","light source|road equipment|physical sign|road traffic control device","transport infrastructure" ,""]
+  ],
+  "material": [
+["aluminium",663,0,"Aluminium-4.jpg","Aluminium",212,"",0,"","metal|medication|building material|light metal|combustible powder|p-block","bauxite" ,"dye"],
+["glass",11469,0,"Drinkware.jpg","Glass",179,"",0,"","solid|material|amorphous solid|building material","" ,""],
+["soil",36133,0,"Stagnogley.JPG","Soil",166,"",0,"","building material|heterogeneous mixture|natural system|astronomical body part|granular material|organic matter","" ,"water purification|plant development|water storage"],
+["sand",34679,0,"River sand of Chinna Salem.jpg","Sand",162,"",0,"","clastic sediment|dry bulk cargo|granular material|natural building material","" ,""],
+["window",35473,0,"Malý Berlín 1084u.jpg","Window",158,"",0,"","building material|architectural element|bay|separator","glass" ,"daylighting|ventilation|view"],
+["brick",40089,0,"Brick.jpg","Brick",137,"",0,"","building material|brick","loam|clinker brick|clay" ,""],
+["cement",45190,0,"Cement 02 (cropped).jpg","Cement",111,"",0,"","building material|binder","limestone|clay" ,""],
+["mud",170449,0,"A team of stretcher bearers struggle through deep mud to carry a wounded man to safety near Boesinghe on 1 August 1917 during the Third Battle of Ypres. Q5935.jpg","Mud",105,"",0,"","mixture|building material|clastic sediment","" ,""],
+["sandstone",13085,0,"SmallCrater06 ST 08.JPG","Sandstone",91,"",0,"","natural building material|clastic sedimentary rock|generic sandstone","heavy mineral|bioclast|lithoclast|mica|feldspar|quartz" ,""],
+["paint",174219,0,"Orange peeling paint -a.jpg","Paint",86,"",0,"","material|paint or oil or applicant|coating","binder|pigment" ,"painting|dyeing"],
+["stone",22731,0,"Packed rocks.jpg","Stone",84,"",0,"","physical object|building material|inorganic substance","" ,"stoning|masonry|gastrolith|dry landscape garden|stone tool|stone throwing"],
+["permafrost",179918,0,"Birch Creek permafrost.jpg","Permafrost",76,"",0,"Russia|United States|Canada","cryolitic zone","" ,""],
+["menhir",193475,0,"Dol de Bretagne (p8310026).jpg","Menhir",75,"",0,"","megalith|monolith|standing stone|monument","stone" ,""],
+["tar",186209,0,"Corn Stover Tar from Pyrolysis by Microwave Heating.jpg","Tar",74,"",0,"","","" ,"waterproofing"]
   ]
 };
