@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://world-architecture-atlas.vercel.app/sitemap.xml
+Sitemap: https://world-architecture-atlas-zeta.vercel.app/sitemap.xml
