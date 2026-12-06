@@ -1,0 +1,28 @@
+Blobitecture (from blob architecture), blobism and blobismus are terms for a movement in architecture in which buildings have an organic, amoeba-shaped building form. Though the term blob architecture was already in vogue in the mid-1990s, the word blobitecture first appeared in print in 2002, in William Safire's "On Language" column in the New York Times Magazine. Though intended in the Safire article to have a derogatory meaning, the word stuck and is often used to describe buildings with curved and rounded shapes.
+
+
+== Origins of the term "blob architecture" ==
+The term "blob" was used by the Czech-British architect Jan Kaplický for the first time for the "Blob Office Building" in London in 1986. The building was characterized by an organic, aerodynamic shape and was touted for being energy-saving. 'Blob architecture' was coined by architect Greg Lynn in 1995 in his experiments in digital design with metaball graphical software. Soon a range of architects and furniture designers began to experiment with this "blobby" software to create new and unusual forms.
+The word "blobitecture" itself is a portmanteau of the words "blob" and "architecture".
+Despite its seeming organicism, blob architecture is not possible without computer-aided design programs. Architects derive the forms by manipulating algorithms on computer modeling platforms. Other computer-aided design functions used are the nonuniform rational B-spline or NURBS, freeform surfaces, and digitizing of sculpted forms similar to computed tomography.
+
+
+== Precedents ==
+
+One precedent is Archigram, a group of English architects working in the 1960s, to which Peter Cook belonged. They were interested in inflatable architecture as well as in the shapes that could be generated from plastic. Ron Herron, also a member of Archigram, created blob-like architecture in his projects from the 1960s, such as Walking Cities and Instant City, as did Michael Webb with Sin Centre.
+Buckminster Fuller's work with geodesic domes provided both stylistic and structural precedents. Geodesic domes form the building blocks for The Eden Project.
+Niemeyer's Edificio Copan built in 1957 undulates asymmetrically, invoking the irregular non-linearity often seen in blobitecture. There was an air of psychedelia in the 1970s that these experimental architecture projects were a part of.  
+
+ 
+The Flintstone House by William Nicholson in 1976 was built over large inflated balloons. Frederick Kiesler's unbuilt Endless House is another instance of early blob-like architecture, although it is symmetrical in plan and designed before computers; his design for the Shrine of the Book (construction begun 1965) which has the characteristic droplet form of fluid also anticipates forms that interest architects today. Similarly, the work of Vittorio Giorgini (Casa Saldarini), Pascal Haüsermann, and especially that of Antti Lovag are examples of successfully built blobs. The latter built the famous Palais Bulles close to Cannes on the French Côte d'Azur, owned by fashion designer Pierre Cardin.
+On the basis of form rather than technology, the organic designs of Antoni Gaudi in Barcelona and of the Expressionists like Bruno Taut and Hermann Finsterlin are considered to be blob architecture. The emergence of new aesthetic-oriented architectural theories like OOO have led contemporary architects to explicitly examine the formal-technological-theoretical implications of blobitecture, including digital-physical augmented reality works of architects like iheartblob.
+
+
+== Built examples ==
+
+The term, especially in popular parlance, has come to be associated with odd-looking buildings including Frank Gehry's Guggenheim Museum Bilbao (1997) and the Experience Music Project (2000). These, in the narrower sense, are not blob buildings, even though they were designed by advanced computer-aided design tools, CATIA in particular. The reason for this is that they were designed from physical models rather than from computer manipulations. The first full blob building was built in the Netherlands by Lars Spuybroek (NOX) and Kas Oosterhuis. Called the Water Pavilion (1993–1997), it has a fully computer-based shape manufactured with computer-aided design tools and an electronic interactive interior where sound and light can be transformed by the visitor.
+A building that also can be considered an example of a blob is Peter Cook and Colin Fournier's Kunsthaus (2003) in Graz, Austria. Other instances are Roy Mason's Xanadu House (1979), and a rare excursion into the field by Herzog & de Meuron in their Allianz Arena (2005).
+By 2005, Norman Foster had involved himself in blobitecture to some extent as well with his brain-shaped design for the Philological Library at the Free University of Berlin and The Glasshouse, Gateshead. French-born architect Ephraim Henry Pavie built the free-shaped Biomorphic House (2012) in Israel.
+
+
+== Gallery ==
