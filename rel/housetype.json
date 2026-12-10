@@ -16,6 +16,7 @@
 "782970":[["know","city",220,"Rome",1]],
 "1202402":[["know","city",84,"London",1]],
 "940435":[["geo","landform",75520,"Plateau",1],["know","country",17,"Japan",1]],
+"695207":[["trades","material",695207,"Log cabin",0],["trades","material",884694,"Log building",2]],
 "6502413":[["media","album",17182953,"Everything Will Be Alright in the End",2]],
 "15304525":[["know","museum",170495,"Topkapı Palace",1],["history","city",16869,"Constantinople",1],["know","empire",12560,"Ottoman Empire",1],["history","state",12560,"Ottoman Empire",1],["know","city",16869,"Constantinople",1],["music","genre",1344,"Opera",2],["media","stage",210711,"Die Entführung aus dem Serail",2],["media","book",451831,"Amadeus",2],["media","stage",16959518,"La circassienne",2],["media","tv",2616676,"Where on Earth Is Carmen Sandiego?",2]],
 "4382778":[["food","dessert",4382778,"Gingerbread house",0]],
@@ -28,10 +29,12 @@
 "496417":[["know","holiday",182242,"Sukkot",1],["know","country",79,"Egypt",1]],
 "12020836":[["tech","invention",629000,"Timber framing",1],["know","country",183,"Germany",1],["know","country",142,"France",1],["know","country",20,"Norway",1],["know","country",39,"Switzerland",1]],
 "2296205":[["brands","brand",2296205,"Earthship",0],["know","river",160636,"Rio Grande",1]],
+"1249686":[["trades","material",1249686,"Izba",0]],
 "875783":[["know","country",148,"China",1],["politics","intorg",7809,"UNESCO",1]],
 "6453233":[["know","country",851,"Saudi Arabia",1]],
 "1365179":[["know","country",142,"France",1]],
 "1188166":[["know","country",252,"Indonesia",1]],
+"884742":[["trades","material",884742,"Log house",0],["trades","material",884694,"Log building",2]],
 "1190371":[["politics","intorg",171183,"Intergovernmental Panel on Climate Change",1],["know","country",142,"France",1],["know","country",39,"Switzerland",1]],
 "2114972":[["myth","society",159658,"ODESSA",2]],
 "2915018":[["know","country",739,"Colombia",1],["know","country",155,"Brazil",1]],
@@ -75,4 +78,5 @@
 "2497291":[["media","painter",102289,"Buckminster Fuller",1],["know","inventor",102289,"Buckminster Fuller",1],["tech","inventor",102289,"Buckminster Fuller",1]],
 "188014":[["know","island",662158,"North Uist",1]],
 "13107038":[["know","country",1019,"Madagascar",1],["know","country",423,"North Korea",1]],
-"16933577":[["know","country",17,"Japan",1],["know","city",8646,"Hong Kong",1],["know","country",148,"China",1],["know","country",258,"South Africa",1]]}
+"16933577":[["know","country",17,"Japan",1],["know","city",8646,"Hong Kong",1],["know","country",148,"China",1],["know","country",258,"South Africa",1]],
+"1362233":[["trades","material",884694,"Log building",2]]}
