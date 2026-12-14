@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to build a house, and the amenities to put in it · World Architecture Atlas</title>
+<meta name="description" content="How a house is built step by step: budget, land, permits, foundation, framing, rough-ins, finishes and inspections, plus an amenities checklist, room-by-room needs, rough costs and building methods.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<meta name="google-adsense-account" content="ca-pub-4542412548451450">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4542412548451450" crossorigin="anonymous"></script>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0e0d16">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<style>
+.hb-wrap { max-width: 1100px; margin: 0 auto; }
+.hb-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 6px 0 18px; justify-content: center; }
+.hb-tabs button { border: 1px solid var(--border); background: var(--surface); color: var(--text); border-radius: 999px; padding: 8px 14px; font: inherit; font-size: 13.5px; font-weight: 600; cursor: pointer; }
+.hb-tabs button.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+.hb-panel { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px 26px; line-height: 1.65; }
+.hb-panel h2 { margin-top: 0; } .hb-panel h3 { margin: 20px 0 6px; } .hb-panel a { color: var(--accent); }
+.elink { cursor: pointer; text-decoration: underline dotted; text-underline-offset: 3px; color: var(--accent); }
+.hb-warn { background: var(--surface2); border-left: 4px solid var(--accent); padding: 8px 12px; border-radius: 8px; margin-top: 16px; }
+.hb-stages li { margin-bottom: 4px; }
+.hb-steps { display: grid; gap: 10px; }
+.hb-steps > div { position: relative; border: 1px solid var(--border); border-radius: 12px; padding: 12px 16px 12px 58px; background: var(--bg2); }
+.hb-steps > div > b { position: absolute; left: 14px; top: 12px; width: 32px; height: 32px; border-radius: 50%; background: var(--accent); color: #fff; display: grid; place-items: center; }
+.hb-steps h3 { margin: 2px 0 4px; font-size: 16.5px; } .hb-steps p { margin: 0; }
+.am-grp { margin: 16px 0 6px; font-weight: 800; font-size: 16px; }
+.am-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 6px 14px; }
+.am-list label { display: flex; gap: 10px; align-items: flex-start; padding: 7px 10px; border-radius: 10px; background: var(--bg2); border: 1px solid var(--border-soft); cursor: pointer; font-size: 14px; line-height: 1.4; }
+.am-list input { margin-top: 3px; accent-color: var(--accent); width: 17px; height: 17px; flex: none; }
+.am-list small { display: block; color: var(--muted); font-size: 12.5px; }
+.req { display: inline-block; font-size: 10.5px; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; color: #fbbf24; margin-left: 4px; }
+.am-count { color: var(--muted); font-size: 13px; }
+.hb-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
+.hb-card { border: 1px solid var(--border); border-radius: 12px; padding: 12px 16px; background: var(--bg2); font-size: 14px; }
+.hb-card h3 { margin: 2px 0 6px; font-size: 16.5px; } .hb-card p { margin: 4px 0; } .hb-card ul { margin: 4px 0; padding-left: 18px; }
+.hb-card .tip { color: var(--muted); font-size: 13px; }
+.hb-calc { display: grid; gap: 10px; background: var(--bg2); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; margin: 12px 0; }
+.hb-calc label { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; font-weight: 600; }
+.hb-calc input, .hb-calc select { background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 6px 8px; font: inherit; }
+.hb-calc input { width: 110px; }
+.est-row { display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-soft); padding: 5px 0; font-size: 14.5px; }
+.est-row.tot { font-weight: 800; font-size: 17px; border: 0; color: var(--accent); }
+.split-row { display: grid; grid-template-columns: 230px 1fr 48px; gap: 10px; align-items: center; margin: 5px 0; font-size: 14px; }
+.split-bar { height: 12px; border-radius: 6px; background: var(--accent); opacity: .85; }
+.hb-dl dt { font-weight: 800; margin-top: 10px; } .hb-dl dd { margin: 2px 0 0; }
+.hb-note { font-size: 12.5px; color: var(--muted); margin-top: 20px; text-align: center; }
+@media (max-width: 700px) {
+  .hb-tabs { flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start; padding-bottom: 6px; scrollbar-width: none; }
+  .hb-tabs button { flex: none; } .hb-panel { padding: 16px 14px; } .split-row { grid-template-columns: 1fr 1fr 40px; } .am-list { grid-template-columns: 1fr; }
+}
+@media print { header, footer, nav, .hb-tabs, .hero, #amenprint, .m-bar, .m-fab, #chat-btn { display: none !important; } .hb-panel { border: 0; } .hb-panel[hidden] { display: none !important; } }
+</style>
+</head>
+
+<body data-page="buildhouse">
+<main class="hb-wrap">
+  <section class="hero" style="text-align:center"><p class="kicker">Guide · Building a house</p><h1>How a house gets built, <span class="grad">and what to put in it</span></h1>
+    <p class="lead">From an empty plot to moving in: planning, permits, each stage of construction, the amenities every home needs, rough costs, and the words builders use.</p></section>
+
+  <div class="hb-tabs" id="tabs" role="tablist">
+    <button data-t="overview" class="on">🏠 Overview</button><button data-t="plan">📝 Plan and permits</button><button data-t="build">🏗️ Step by step</button>
+    <button data-t="amenities">✅ Amenities checklist</button><button data-t="rooms">🛋️ Room by room</button><button data-t="cost">💰 Costs</button>
+    <button data-t="methods">🧱 Ways to build</button><button data-t="words">📖 Words to know</button>
+  </div>
+
+  <section class="hb-panel" id="t-overview">
+    <h2>The big picture</h2>
+    <p>Building a new house usually takes <b>4–8 months of planning and permits</b>, then <b>7–12 months of construction</b> for a typical family home: longer for custom homes, shorter for prefabricated ones. Most people don't build it themselves: they hire people to design it and build it, and make thousands of decisions along the way.</p>
+    <h3>The team</h3>
+    <ul>
+      <li><b>Architect or designer</b>: draws the plans and makes sure they meet the building code. Some people buy ready-made plans instead.</li>
+      <li><b>Structural engineer</b>: sizes the foundation, beams and anything unusual (big windows, steep sites, earthquake or hurricane zones).</li>
+      <li><b>General contractor (builder)</b>: runs the job, hires and schedules the trades, orders materials and deals with inspections.</li>
+      <li><b>Trades</b>: excavation, concrete, framing (carpenters), roofing, plumbing, electrical, HVAC (heating and cooling), insulation, drywall, flooring, tiling, painting, landscaping. Plumbing, electrical and gas work must be done by licensed trades in most places.</li>
+      <li><b>Building inspector</b>: from the local government; checks the work at each stage.</li>
+      <li><b>Lender</b>: most people pay with a construction loan that pays the builder in stages.</li>
+    </ul>
+    <h3>The stages at a glance</h3>
+    <ol class="hb-stages">
+      <li><b>Budget and land</b>: what you can spend, where you can build.</li>
+      <li><b>Design and engineering</b>: floor plans, elevations, structural drawings.</li>
+      <li><b>Permits</b>: the local authority approves the plans.</li>
+      <li><b>Site work and foundation</b>: clearing, digging, utilities, concrete.</li>
+      <li><b>Framing and roof</b>: the skeleton, walls and roof go up.</li>
+      <li><b>"Dried in"</b>: windows, doors and roofing keep the weather out.</li>
+      <li><b>Rough-ins</b>: pipes, wires and ducts go inside the walls, then get inspected.</li>
+      <li><b>Insulation and drywall</b>: the walls get closed up.</li>
+      <li><b>Finishes</b>: floors, cabinets, tile, paint, fixtures, outside cladding.</li>
+      <li><b>Final inspection</b>: the certificate of occupancy lets you move in.</li>
+    </ol>
+    <p class="hb-warn">This guide explains the process in general terms. Building codes, permits and costs differ by country, state and city. Always follow your local code and use licensed professionals for structural, electrical, plumbing and gas work.</p>
+  </section>
+
+  <section class="hb-panel" id="t-plan" hidden>
+    <h2>Plan, budget and permits</h2>
+    <h3>1. Set a real budget</h3>
+    <p>Split it into: <b>land</b>; <b>"soft costs"</b> (design, engineering, surveys, permits, fees and loan costs, often 10–20% of the build); <b>construction</b>; and a <b>contingency</b> of 10–20% for surprises. Almost every house goes over the first estimate, usually because of choices made along the way.</p>
+    <h3>2. Choose the land carefully</h3>
+    <ul>
+      <li><b>Zoning</b>: what can be built, how tall, how big, and how far from the boundaries (setbacks).</li>
+      <li><b>Utilities</b>: is there mains water, sewer, electricity, gas and internet at the road? Bringing them in, or drilling a well and installing a septic system, can cost tens of thousands.</li>
+      <li><b>Soil and slope</b>: a soil (geotechnical) test shows what foundation you need. Steep or rocky sites cost more.</li>
+      <li><b>Flooding and hazards</b>: check flood maps, wildfire, earthquake and hurricane zones, which affect design and insurance.</li>
+      <li><b>Access, orientation and rules</b>: road access, which way the sun comes from, and any homeowners' association rules.</li>
+    </ul>
+    <h3>3. Design</h3>
+    <p>Decide what you need before you fall for a look: number of bedrooms and bathrooms, where the kitchen and living areas go, storage, accessibility, and room to grow. A compact, simple shape (fewer corners and roof lines) is cheaper to build and heat. Face living areas and big windows towards the sun (south in the northern hemisphere) for light and free winter warmth, with roof overhangs to shade them in summer.</p>
+    <h3>4. Permits and inspections</h3>
+    <p>The local building department reviews the plans against the building code (in the US, usually based on the International Residential Code). Typical approvals: a building permit, plus separate electrical, plumbing and mechanical permits, and sometimes septic, well, driveway and tree-removal permits. The inspector then visits at set stages: footings, foundation, framing, rough plumbing, electrical and mechanical, insulation, and final. Covering work before it's inspected can mean ripping it out again.</p>
+    <h3>5. Choose a builder</h3>
+    <p>Get at least three detailed bids for the same plans. Check licences, insurance, reviews and recent houses they built. Sign a written contract with the price, what's included ("allowances" for things like flooring and fixtures), a payment schedule tied to stages, the timeline, how changes are priced, and warranties.</p>
+  </section>
+
+  <section class="hb-panel" id="t-build" hidden>
+    <h2>Building it, step by step</h2>
+    <div class="hb-steps">
+      <div><b>1</b><h3>Site preparation</h3><p>Surveyors mark the house's corners. The site is cleared, topsoil is saved, the ground is levelled, and temporary power, a toilet and erosion fences go in. Trenches are dug for water, sewer and power lines.</p></div>
+      <div><b>2</b><h3>Foundation</h3><p>Three common types: a <b>slab</b> (concrete poured on the ground, cheapest, common in warm climates), a <b>crawl space</b> (a short wall with space under the floor for pipes), or a <b>basement</b> (extra living or storage space, common in cold climates where foundations must go below the frost line anyway). Footings, drainage around the base, and waterproofing come first. Concrete then cures for days to weeks.</p></div>
+      <div><b>3</b><h3>Framing</h3><p>The skeleton: floor joists, walls, and roof trusses or rafters. Most houses in North America use timber framing; elsewhere <span class="elink" data-name="brick">brick</span>, concrete block, <span class="elink" data-name="autoclaved aerated concrete">autoclaved aerated concrete</span>, steel or insulated concrete forms are common. Walls are wrapped in sheathing (<span class="elink" data-name="plywood">plywood</span> or OSB) for strength.</p></div>
+      <div><b>4</b><h3>Roof, windows and doors</h3><p>Roofing (underlayment, then shingles, <span class="elink" data-name="roof tile">roof tile</span>, or metal), flashing around chimneys and valleys, and then the <span class="elink" data-name="window">window</span>s and exterior <span class="elink" data-name="door">door</span>s. Once the house is "dried in", inside work can carry on in any weather.</p></div>
+      <div><b>5</b><h3>Rough-ins</h3><p>Before the walls are closed: <b>plumbing</b> (supply pipes, drains and vents), <b>electrical</b> (cables, boxes, the main panel), <b>HVAC</b> (ducts, heat pump or furnace lines, ventilation), plus low-voltage wiring (network cable, alarm, speakers). Then the rough-in inspections.</p></div>
+      <div><b>6</b><h3>Insulation and air sealing</h3><p>Insulation goes into walls, roof and floors (fibreglass, mineral wool, cellulose, or spray foam), and every gap is sealed. This step decides how much the house costs to heat and cool for its whole life. A "blower door" test can measure how airtight it is.</p></div>
+      <div><b>7</b><h3>Drywall</h3><p><span class="elink" data-name="gypsum drywall">Plasterboard</span> is hung, taped, filled and sanded, or walls are <span class="elink" data-name="plaster">plaster</span>ed. Then primer.</p></div>
+      <div><b>8</b><h3>Interior finishes</h3><p>Interior doors and trim, cabinets, countertops, <span class="elink" data-name="tile">tile</span>, flooring, paint, <span class="elink" data-name="stairs">stairs</span> and railings. This is where most of the choices (and budget overruns) happen.</p></div>
+      <div><b>9</b><h3>Exterior finishes</h3><p>Siding, <span class="elink" data-name="brick">brick</span> or render, gutters, <span class="elink" data-name="deck">deck</span>s and porches, the driveway and paths, final grading so water drains away from the house, and landscaping.</p></div>
+      <div><b>10</b><h3>Fixtures and hook-ups</h3><p>Sinks, toilets, taps, lights, switches and sockets, appliances, the water heater and the heating system are installed and tested. The utilities are connected for good.</p></div>
+      <div><b>11</b><h3>Final inspection and handover</h3><p>The final inspection leads to a <b>certificate of occupancy</b>. Walk through with the builder and write a "punch list" of anything to fix. Collect manuals, warranties and as-built drawings.</p></div>
+    </div>
+  </section>
+
+  <section class="hb-panel" id="t-amenities" hidden>
+    <h2>Amenities checklist</h2>
+    <p class="muted">Tick what you want to include; the list is saved in this browser. "Usually required" items are required by building codes in many places (the exact list depends on where you live).</p>
+    <div id="amen"></div>
+    <p style="margin-top:14px"><button class="btn" id="amenprint" type="button">🖨️ Print my checklist</button></p>
+  </section>
+
+  <section class="hb-panel" id="t-rooms" hidden>
+    <h2>Room by room</h2>
+    <div class="hb-cards" id="rooms"></div>
+  </section>
+
+  <section class="hb-panel" id="t-cost" hidden>
+    <h2>What it costs</h2>
+    <p>Construction costs vary hugely by country, region, site and finishes. As a very rough guide for the United States in 2026, building a house (not counting land) often costs <b>$150–250 per square foot</b> for simple builder-grade homes, <b>$250–400</b> for mid-range custom homes, and <b>$400 or more</b> for high-end homes or expensive regions. Prefabricated and modular homes can be cheaper and faster, but need land, a foundation and utilities too.</p>
+    <div class="hb-calc">
+      <label>Size <input type="number" id="sz" value="2000" min="300" max="20000" step="50"> <select id="unit"><option value="ft">sq ft</option><option value="m">m²</option></select></label>
+      <label>Finish <select id="fin"><option value="0">Basic (builder grade)</option><option value="1" selected>Mid-range</option><option value="2">High-end</option></select></label>
+      <label>Land and site <select id="land"><option value="0">Already own serviced land</option><option value="1" selected>Need utilities brought in</option><option value="2">Steep or remote site, well and septic</option></select></label>
+      <div id="est"></div>
+    </div>
+    <h3>Where the money usually goes</h3>
+    <div id="split"></div>
+    <h3>Ways to save</h3>
+    <ul>
+      <li>Keep the shape simple: a rectangle with one roof line is far cheaper than many corners and dormers.</li>
+      <li>Put kitchens and bathrooms near each other (or stacked) to shorten pipes.</li>
+      <li>Use standard window and door sizes, and stock materials.</li>
+      <li>Spend on what's hard to change later (insulation, windows, structure, wiring) and save on what's easy to upgrade (light fittings, taps, paint).</li>
+      <li>Decide everything before building starts: changes during construction are the biggest cause of overruns.</li>
+    </ul>
+  </section>
+
+  <section class="hb-panel" id="t-methods" hidden>
+    <h2>Ways to build a house</h2>
+    <div class="hb-cards">
+      <div class="hb-card"><h3>Stick-built timber frame</h3><p>Walls framed on site from timber studs. The most common way in North America, Scandinavia and Australia: flexible, fast and well understood.</p></div>
+      <div class="hb-card"><h3>Masonry</h3><p>Load-bearing <span class="elink" data-name="brick">brick</span>, concrete block or <span class="elink" data-name="autoclaved aerated concrete">autoclaved aerated concrete</span>, common in Europe, Latin America and much of Asia and Africa. Durable, fire-resistant and good at storing heat, but slower to build.</p></div>
+      <div class="hb-card"><h3>Modular and prefab</h3><p>Rooms or wall panels are built in a factory, trucked to the site and craned onto the foundation. Faster, with less waste and fewer weather delays.</p></div>
+      <div class="hb-card"><h3>Insulated concrete forms (ICF)</h3><p>Foam blocks stacked like Lego and filled with concrete: very strong, quiet and energy-efficient. Popular in hurricane and tornado areas.</p></div>
+      <div class="hb-card"><h3>Structural insulated panels (SIPs)</h3><p>Foam sandwiched between two boards, making whole walls and roofs. Fast to put up and very airtight.</p></div>
+      <div class="hb-card"><h3>Timber frame and log</h3><p>Heavy posts and beams joined with traditional joints, or a <span class="elink" data-name="log house">log house</span>. Beautiful, but more skilled work and cost.</p></div>
+      <div class="hb-card"><h3>Steel frame</h3><p>Light-gauge steel studs instead of timber: straight, termite-proof and non-combustible.</p></div>
+      <div class="hb-card"><h3>Passive house</h3><p>A standard, not a material: super-insulated, airtight, with heat-recovery ventilation, using up to about 90% less heating energy. See <span class="elink" data-name="passive houses">passive houses</span>.</p></div>
+      <div class="hb-card"><h3>Natural building</h3><p><span class="elink" data-name="adobe">adobe</span>, <span class="elink" data-name="mudbrick">mudbrick</span>, rammed earth, straw bale, cob, or an <span class="elink" data-name="earthship">earthship</span>. Low-carbon and local; needs builders and inspectors who know the method.</p></div>
+      <div class="hb-card"><h3>Tiny houses and container homes</h3><p>Small homes on wheels or foundations, or built from shipping containers. Cheap to run, but zoning and codes often limit where you can live in them.</p></div>
+    </div>
+    <p style="margin-top:14px">Explore traditional homes around the world in <a href="browse.html?kind=housetype">Types of houses</a>, and materials in <a href="browse.html?kind=material">Building materials</a>.</p>
+  </section>
+
+  <section class="hb-panel" id="t-words" hidden>
+    <h2>Words to know</h2>
+    <dl class="hb-dl">
+      <dt>Building code</dt><dd>The rules for safe construction: structure, fire, electrical, plumbing, energy, accessibility.</dd>
+      <dt>Setback</dt><dd>The minimum distance between the house and the plot boundaries.</dd>
+      <dt>Footing</dt><dd>The wide concrete base under foundation walls that spreads the house's weight.</dd>
+      <dt>Frost line</dt><dd>How deep the ground freezes in winter; footings go below it so frost can't lift them.</dd>
+      <dt>Joist, stud, rafter, truss</dt><dd>Floor beams, wall posts, sloping roof beams, and factory-made triangular roof frames.</dd>
+      <dt>Load-bearing wall</dt><dd>A wall that holds up the floor or roof above. Never remove one without an engineer.</dd>
+      <dt>Sheathing</dt><dd>Boards on the outside of the frame that stiffen it and hold the cladding.</dd>
+      <dt>Flashing</dt><dd>Metal or membrane strips that steer water away from joints, windows and roof edges.</dd>
+      <dt>Dried in</dt><dd>The stage when roof, windows and doors keep the weather out.</dd>
+      <dt>Rough-in</dt><dd>Pipes, wires and ducts installed inside open walls, before they're covered.</dd>
+      <dt>HVAC</dt><dd>Heating, ventilation and air conditioning.</dd>
+      <dt>Heat pump</dt><dd>An efficient electric system that moves heat in or out of the house, for both heating and cooling.</dd>
+      <dt>R-value / U-value</dt><dd>How well something insulates: higher R-value, or lower U-value, is better.</dd>
+      <dt>GFCI / RCD</dt><dd>A safety device that cuts power in a split second if current leaks (for example through a person), required near water.</dd>
+      <dt>AFCI</dt><dd>A breaker that detects dangerous electrical arcing, a common cause of house fires.</dd>
+      <dt>Egress window</dt><dd>A window big enough to escape through in a fire; required in bedrooms in many codes.</dd>
+      <dt>Septic system</dt><dd>An underground tank and drain field that treats waste water where there's no sewer.</dd>
+      <dt>Allowance</dt><dd>An amount in the contract for items you haven't chosen yet, like flooring or lights.</dd>
+      <dt>Change order</dt><dd>A written change to the plans or contract during construction, usually with a price.</dd>
+      <dt>Punch list</dt><dd>The list of small fixes to finish before the final payment.</dd>
+      <dt>Certificate of occupancy</dt><dd>The official document that says a house is safe to live in.</dd>
+    </dl>
+  </section>
+
+  <p class="hb-note">General information only, not professional advice. Room, material and house-type names link to their entries in this atlas.</p>
+</main>
+<script src="data-index.js"></script>
+<script src="wikitext.js"></script>
+<script src="common.js"></script>
+<script src="lang.js"></script>
+<script>
+(() => {
+  const $ = s => document.querySelector(s), esc = MA.esc;
+  const link = n => `<span class="elink" data-name="${esc(n)}">${esc(n)}</span>`;
+  const rich = s => esc(s).replace(/\[\[([^\]]+)\]\]/g, (m, n) => link(n));
+  // ---- amenities ----
+  const AM = [
+    ["🔌 Essentials", [
+      ["Safe drinking water", "Mains connection or a tested well", 1], ["Waste water", "Sewer connection or a septic system", 1],
+      ["Electrical service and main panel", "Sized for today plus future heat pump, EV and solar", 1],
+      ["Shock protection (GFCI / RCD)", "Kitchens, bathrooms, laundry, garage and outdoors", 1],
+      ["Heating", "Able to keep living spaces comfortably warm", 1], ["Hot water", "Water heater, tank or tankless", 1],
+      ["At least one full bathroom", "Toilet, sink, and a bath or shower", 1], ["A kitchen", "Sink, cooking appliance, food storage and counter space", 1],
+      ["Smoke alarms", "In every bedroom, outside sleeping areas and on every floor, ideally interconnected", 1],
+      ["Carbon monoxide alarms", "If anything burns fuel, or the garage is attached", 1], ["Escape (egress) windows in bedrooms", "Big enough to climb out of in a fire", 1],
+      ["Exhaust fans", "In bathrooms and over the stove, vented outside", 1], ["Insulation to the energy code", "Walls, roof, floors and windows", 1],
+      ["Handrails and guards", "On stairs, and on drops such as decks and balconies", 1], ["Visible house number", "So emergency services can find you", 1],
+    ]],
+    ["🛋️ Comfort", [
+      ["Cooling", "Central air conditioning or a heat pump"], ["Whole-house ventilation (HRV/ERV)", "Fresh air without losing heat; important in airtight houses"],
+      ["Laundry room", "Washer and dryer hook-ups, a sink and a floor drain"], ["Lots of storage", "Walk-in wardrobes, linen cupboard, pantry"],
+      ["Mudroom or entry storage", "Hooks, bench and shoe storage by the door you use most"], ["Garage or carport", ""],
+      ["Covered porch, patio or deck", ""], ["Outdoor taps and sockets", "Front and back"], ["Good lighting plan", "Dimmers, under-cabinet lights, lights in wardrobes"],
+      ["Sound insulation", "Between bedrooms, bathrooms and living areas"], ["Water filter or softener", "Where the water is hard"],
+    ]],
+    ["⚡ Energy and the future", [
+      ["Heat pump", "For heating and cooling; the most efficient choice in most climates"], ["Heat-pump water heater", ""],
+      ["Solar panels", "Or at least a solar-ready roof and conduit"], ["Home battery", "Backup power and storing solar energy"],
+      ["EV charger", "Or a dedicated high-power circuit in the garage"], ["Induction cooktop", "Fast, efficient and no gas indoors"],
+      ["Smart thermostat", ""], ["High-performance windows", "Double or triple glazing with low-E coatings"], ["LED lighting throughout", ""],
+      ["Rainwater tank", "For garden watering"], ["Spare panel capacity", "Room for circuits you'll add later"],
+    ]],
+    ["♿ Safety and accessibility", [
+      ["Fire sprinklers", "Required in new homes in some places, such as California"], ["A step-free entrance", ""],
+      ["A bedroom and full bathroom on the ground floor", "Useful for guests, injuries and old age"], ["Wider doors and halls", "About 90 cm (36 in) doors"],
+      ["Blocking for grab bars", "Solid wood in bathroom walls so bars can be added later"], ["Lever handles and rocker switches", "Easier for everyone"],
+      ["Security", "Good locks, outdoor lighting, alarm or cameras"], ["Radon protection", "Where radon gas is common"],
+      ["Safe room or storm shelter", "In tornado and hurricane areas"],
+    ]],
+    ["🌐 Connectivity and work", [
+      ["Fibre or cable internet entry", "With a spare conduit into the house"], ["Network cable to key rooms", "Office, TV, and ceiling spots for Wi-Fi access points"],
+      ["Plenty of sockets", "Including USB, and sockets in the kitchen island"], ["Home office", "A quiet room with a door, good light and cable"],
+    ]],
+  ];
+  const KEY = "house-amenities"; let got = {}; try { got = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
+  $("#amen").innerHTML = AM.map(([g, items], gi) => `<div class="am-grp">${g} <span class="am-count" data-g="${gi}"></span></div><div class="am-list">${items.map((it, i) => { const id = gi + "-" + i;
+    return `<label><input type="checkbox" data-id="${id}"${got[id] ? " checked" : ""}><span>${esc(it[0])}${it[2] ? `<span class="req">usually required</span>` : ""}${it[1] ? `<small>${esc(it[1])}</small>` : ""}</span></label>`; }).join("")}</div>`).join("");
+  const counts = () => AM.forEach((g, gi) => { const n = g[1].filter((_, i) => got[gi + "-" + i]).length; $(`.am-count[data-g="${gi}"]`).textContent = `${n} of ${g[1].length}`; });
+  $("#amen").onchange = e => { const c = e.target.closest("input[data-id]"); if (!c) return; if (c.checked) got[c.dataset.id] = 1; else delete got[c.dataset.id]; localStorage.setItem(KEY, JSON.stringify(got)); counts(); };
+  counts(); $("#amenprint").onclick = () => window.print();
+  // ---- rooms ----
+  const RM = [
+    ["kitchen", "🍳", ["A sink, cooking appliance, fridge space and a vented range hood", "Counter space on both sides of the sink and hob", "Sockets along every counter (US code: no spot more than 60 cm / 2 ft from one)", "Shock-protected (GFCI/RCD) sockets near water"], ["An island, a [[pantry]], under-cabinet lights, a dishwasher, induction hob"], "Keep sink, hob and fridge within a few steps of each other (the \"work triangle\")."],
+    ["bathroom", "🛁", ["Toilet, sink and a bath or shower", "An exhaust fan vented outside", "Shock-protected sockets", "Waterproofing behind tiles and a floor that slopes to the drain in wet rooms"], ["Heated floor, two sinks, a walk-in shower, a niche for bottles, blocking for grab bars"], "Put the toilet out of view of the door when you can."],
+    ["bedroom", "🛏️", ["An escape (egress) window", "A smoke alarm", "A wardrobe or [[closet]]", "Sockets on each wall"], ["Blackout blinds, a ceiling fan, sound insulation, a reading light by the bed"], "Keep bedrooms away from the garage and the busiest rooms."],
+    ["living room", "🛋️", ["Daylight and a view", "Sockets and a network point by the TV wall", "Heating and cooling"], ["A fireplace or stove (with ventilation), built-in shelves, dimmable lights"], "Plan furniture and the TV wall before placing windows and doors."],
+    ["dining room", "🍽️", ["Space for chairs to pull out (about 90 cm / 3 ft around the table)", "A light centred over the table"], ["Doors to a patio, a sideboard niche"], "Open-plan dining next to the kitchen suits most families today."],
+    ["laundry room", "🧺", ["Water and drain hook-ups", "A vent for the dryer (or a heat-pump dryer)", "A floor drain or drip tray"], ["A sink, folding counter, hanging rail and cupboards"], "Near the bedrooms saves carrying baskets up and down stairs."],
+    ["home office", "💻", ["A door for quiet", "Good daylight and lighting", "Network cable and plenty of sockets"], ["Built-in desk and shelves, sound insulation"], "Face the desk side-on to the window to avoid glare on screens."],
+    ["foyer", "🚪", ["A covered entrance and good lighting", "Somewhere to put shoes and coats"], ["A bench, a mudroom by the garage or back door, a drop zone for keys and mail"], "Most families use the garage or side door more than the front door."],
+    ["garage", "🚗", ["Fire-rated wall and self-closing door to the house", "Shock-protected sockets"], ["An EV charging circuit, a workbench, a floor drain, extra height for storage"], "Make it at least 6 × 6 m (20 × 20 ft) for two cars."],
+    ["utility room", "⚙️", ["Space and access for the heating system, water heater and electrical panel", "Ventilation for anything that burns fuel"], ["A floor drain, room for a battery and solar inverter"], "Put it central to keep pipe and duct runs short."],
+    ["attic", "🏚️", ["Insulation and ventilation (or a sealed, insulated roof)", "Safe access"], ["Boarded floor for storage, room to convert later"], "Keep ducts and pipes out of unheated attics where you can."],
+  ];
+  $("#rooms").innerHTML = RM.map(r => `<div class="hb-card"><h3>${r[1]} ${link(r[0][0].toUpperCase() + r[0].slice(1)).replace(`data-name="${esc(r[0][0].toUpperCase() + r[0].slice(1))}"`, `data-name="${esc(r[0])}"`)}</h3>
+    <p><b>Must have</b></p><ul>${r[2].map(x => `<li>${rich(x)}</li>`).join("")}</ul><p><b>Nice to have</b></p><ul>${r[3].map(x => `<li>${rich(x)}</li>`).join("")}</ul><p class="tip">💡 ${rich(r[4])}</p></div>`).join("");
+  // ---- costs ----
+  const RATE = [[150, 250], [250, 400], [400, 650]], SITE = [[0, 0], [15000, 50000], [40000, 120000]];
+  const usd = n => "$" + Math.round(n / 1000).toLocaleString() + "k";
+  function est() { let sz = +$("#sz").value || 0; if ($("#unit").value === "m") sz *= 10.764; const r = RATE[+$("#fin").value], s = SITE[+$("#land").value];
+    const lo = sz * r[0], hi = sz * r[1], soft = [lo * .12, hi * .2], cont = [(lo + soft[0] + s[0]) * .1, (hi + soft[1] + s[1]) * .15];
+    const row = (t, a, b, c) => `<div class="est-row${c ? " tot" : ""}"><span>${t}</span><span>${usd(a)} – ${usd(b)}</span></div>`;
+    $("#est").innerHTML = row("Construction", lo, hi) + row("Design, permits and fees", soft[0], soft[1]) + (s[1] ? row("Utilities and site work", s[0], s[1]) : "") + row("Contingency (10–15%)", cont[0], cont[1]) +
+      row("Total, not counting the land itself", lo + soft[0] + s[0] + cont[0], hi + soft[1] + s[1] + cont[1], 1) + `<p class="muted" style="margin:6px 0 0;font-size:12.5px">Very rough US figures for 2026. Get real quotes: local prices can be half or double these.</p>`; }
+  ["sz", "unit", "fin", "land"].forEach(id => $("#" + id).addEventListener("input", est)); est();
+  const SPLIT = [["Interior finishes and appliances", 28], ["Framing and structure", 17], ["Plumbing, electrical and HVAC", 15], ["Roof, windows, doors and cladding", 15], ["Site work and foundation", 12], ["Insulation and drywall", 8], ["Final steps and landscaping", 5]];
+  $("#split").innerHTML = SPLIT.map(([t, p]) => `<div class="split-row"><span>${esc(t)}</span><div class="split-bar" style="width:${p * 3}%"></div><b>${p}%</b></div>`).join("") + `<p class="muted" style="font-size:12.5px">Typical shares of the construction cost; every house differs.</p>`;
+  // ---- links to atlas entries ----
+  const KS = ["room", "material", "housetype", "element"];
+  Promise.all(KS.map(MA.loadKind)).then(() => { const idx = {}; KS.forEach(k => ((window.EDU || {})[k] || []).forEach(x => { const n = x[0].toLowerCase(); if (!idx[n]) idx[n] = [k, x[1]]; }));
+    document.querySelectorAll(".elink").forEach(el => { const h = idx[el.dataset.name.toLowerCase()]; if (h) { el.dataset.k = h[0]; el.dataset.q = h[1]; el.tabIndex = 0; el.setAttribute("role", "button"); } else { el.classList.remove("elink"); } }); });
+  // ---- tabs ----
+  function tab(t) { if (!document.getElementById("t-" + t)) t = "overview"; document.querySelectorAll(".hb-panel").forEach(p => p.hidden = p.id !== "t-" + t);
+    document.querySelectorAll("#tabs button").forEach(b => b.classList.toggle("on", b.dataset.t === t)); const on = $("#tabs .on"); if (on) on.scrollIntoView({ block: "nearest", inline: "center" }); }
+  $("#tabs").onclick = e => { const b = e.target.closest("button"); if (!b) return; history.replaceState(null, "", "#" + b.dataset.t); tab(b.dataset.t); };
+  window.addEventListener("hashchange", () => tab(location.hash.slice(1)));
+  tab(location.hash.slice(1));
+})();
+</script>
+<script src="chat.js" data-site="World Architecture Atlas" data-repo="enzo-bet/world-architecture-atlas" data-repo-id="R_kgDOWCGjGw" data-category="General" data-category-id="DIC_kwDOWCGjG84DMWwf" defer></script>
+<script src="atlas-links.js" data-site="arch" defer></script>
+<script src="/mobile.js" defer></script>
+</body>
+</html>
